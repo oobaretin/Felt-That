@@ -72,6 +72,19 @@ struct PaywallView: View {
                     Label("Magnitude ≥ 2.5", systemImage: "checkmark.circle")
                     Label("Manual refresh", systemImage: "checkmark.circle")
                 }
+
+                Section {
+                    Text(LegalCopy.subscriptionDisclosure)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    Link("Privacy Policy", destination: LegalURLs.privacyPolicy)
+                    Link("Terms of Use (EULA)", destination: LegalURLs.termsOfUse)
+                } footer: {
+                    if let message = store.subscriptionService.errorMessage {
+                        Text(message)
+                            .foregroundStyle(.orange)
+                    }
+                }
             }
             .navigationTitle("Upgrade")
             .navigationBarTitleDisplayMode(.inline)

@@ -94,6 +94,7 @@ Broadcast **push** notifications would require a small backend to watch USGS fee
 
 ## Privacy
 
+- Policy (draft for App Store): [docs/privacy-policy.md](docs/privacy-policy.md) — replace with a dedicated URL in `LegalURLs.swift` when ready.
 - Location: when-in-use for zone setup and “use current location”
 - Network: USGS HTTPS feeds only
 - Journal, zones, and preferences: on-device SwiftData (known event IDs remain in UserDefaults for v1)

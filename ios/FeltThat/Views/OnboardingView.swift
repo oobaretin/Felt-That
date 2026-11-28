@@ -89,8 +89,8 @@ struct OnboardingView: View {
 
     private var bottomBar: some View {
         VStack(spacing: FTSpacing.sm) {
-            if step == 2, !locationReady {
-                Text("Choose Allow or Don’t Allow in the system dialog.")
+            if step == 2 {
+                Text("Allow location, enter a ZIP, or continue — you can edit your place under Places.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
@@ -103,7 +103,7 @@ struct OnboardingView: View {
             .buttonStyle(.borderedProminent)
             .tint(FTColor.accent)
             .frame(maxWidth: .infinity, minHeight: FTSpacing.minTouchTarget)
-            .disabled(step == 2 && !locationReady)
+            .disabled(false)
 
             if step > 1 {
                 Button("Back") {

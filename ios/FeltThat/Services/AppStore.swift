@@ -18,6 +18,8 @@ final class AppStore {
     var lastUpdatedAt: Date?
     var showMap = false
     var isPaywallPresented = false
+    /// True when SwiftData fell back to in-memory storage (data won’t persist across launches).
+    var persistenceDegraded = false
     var journal: [FeltJournalEntry]
 
     private var knownEventIDs: Set<String>
@@ -113,7 +115,7 @@ final class AppStore {
         postalCode: String? = nil
     ) {
         let zone = MonitorZone(
-            name: zoneName,
+            name: sanitizedZoneName(zoneName),
             coordinate: coordinate,
             radius: radius,
             unit: unit,
@@ -128,13 +130,17 @@ final class AppStore {
 
     func addZone(_ zone: MonitorZone) {
         guard zones.count < subscriptionService.maxZones else { return }
-        zones.append(zone)
+        var copy = zone
+        copy.name = sanitizedZoneName(zone.name)
+        zones.append(copy)
         persistZones()
     }
 
     func updateZone(_ zone: MonitorZone) {
         guard let i = zones.firstIndex(where: { $0.id == zone.id }) else { return }
-        zones[i] = zone
+        var copy = zone
+        copy.name = sanitizedZoneName(zone.name)
+        zones[i] = copy
         persistZones()
     }
 
@@ -160,7 +166,9 @@ final class AppStore {
     }
 
     func addJournalEntry(for earthquakeID: String, note: String, intensity: Int) {
-        let entry = FeltJournalEntry(earthquakeID: earthquakeID, note: note, intensity: intensity)
+        let safeNote = String(note.prefix(2_000))
+        let clampedIntensity = min(5, max(1, intensity))
+        let entry = FeltJournalEntry(earthquakeID: earthquakeID, note: safeNote, intensity: clampedIntensity)
         journal.insert(entry, at: 0)
         try? settingsRepository.saveJournal(journal)
     }
@@ -170,12 +178,33 @@ final class AppStore {
         for match in matches {
             let unit = match.zone.unit.displayName
             lines.append(
-                """
-                \(match.event.id),\(match.event.magnitude),"\(match.event.place)",\(isoFormatter.string(from: match.event.time)),"\(match.zone.name)",\(String(format: "%.2f", match.distanceInZoneUnit)),\(unit),\(match.event.depthKm)
-                """
+                [
+                    csvField(match.event.id),
+                    csvField(String(format: "%.1f", match.event.magnitude)),
+                    csvField(match.event.place),
+                    csvField(isoFormatter.string(from: match.event.time)),
+                    csvField(match.zone.name),
+                    csvField(String(format: "%.2f", match.distanceInZoneUnit)),
+                    csvField(unit),
+                    csvField(String(format: "%.1f", match.event.depthKm)),
+                ].joined(separator: ",")
             )
         }
         return lines.joined(separator: "\n")
+    }
+
+    private func csvField(_ value: String) -> String {
+        var field = value
+        if field.hasPrefix("=") || field.hasPrefix("+") || field.hasPrefix("-") || field.hasPrefix("@") {
+            field = "'" + field
+        }
+        let escaped = field.replacingOccurrences(of: "\"", with: "\"\"")
+        return "\"\(escaped)\""
+    }
+
+    private func sanitizedZoneName(_ name: String) -> String {
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        return trimmed.isEmpty ? "Place" : String(trimmed.prefix(80))
     }
 
     func presentPaywall() {

@@ -4,6 +4,7 @@ import FeltThatCore
 
 struct FeedView: View {
     @Environment(AppStore.self) private var store
+    @Environment(NetworkMonitor.self) private var network
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     @Namespace private var eventZoom
@@ -13,12 +14,19 @@ struct FeedView: View {
 
     private var zoomEnabled: Bool { !reduceMotion }
 
+    private var feedErrorMessage: String? {
+        if !network.isOnline {
+            return "You're offline. Connect to the internet to refresh USGS data."
+        }
+        return store.errorMessage
+    }
+
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
                 feedHeader
                     .ftPulseSuccess(refreshBump)
-                if let error = store.errorMessage {
+                if let error = feedErrorMessage {
                     errorBanner(error)
                 }
                 ZStack {

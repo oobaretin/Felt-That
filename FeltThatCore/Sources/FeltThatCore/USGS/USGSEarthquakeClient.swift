@@ -36,6 +36,9 @@ public struct USGSFetchCache: Sendable {
 }
 
 public actor USGSEarthquakeClient {
+    /// Guard against oversized or malicious responses (USGS feeds are well under this).
+    public static let maxResponseBytes = 25_000_000
+
     private let session: URLSession
     private var cache = USGSFetchCache(minimumInterval: 60)
 
@@ -54,6 +57,9 @@ public actor USGSEarthquakeClient {
 
         do {
             let (data, response) = try await session.data(from: period.feedURL)
+            guard data.count <= Self.maxResponseBytes else {
+                throw USGSClientError.invalidResponse
+            }
             guard let http = response as? HTTPURLResponse, (200 ... 299).contains(http.statusCode) else {
                 throw USGSClientError.invalidResponse
             }

@@ -117,6 +117,8 @@ struct SettingsView: View {
                 }
 
                 Section("Legal") {
+                    Link("Privacy Policy", destination: LegalURLs.privacyPolicy)
+                    Link("Terms of Use (EULA)", destination: LegalURLs.termsOfUse)
                     Text(store.disclaimerText())
                         .font(.footnote)
                 }

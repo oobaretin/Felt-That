@@ -8,33 +8,47 @@ struct ZonesView: View {
 
     var body: some View {
         NavigationStack {
-            List {
-                ForEach(store.zones) { zone in
-                    Button {
-                        editing = zone
-                    } label: {
-                        VStack(alignment: .leading, spacing: 4) {
-                            HStack {
-                                Text(zone.name).font(.headline)
-                                if zone.isPrimary {
-                                    Text("Primary")
-                                        .font(.caption2.weight(.semibold))
-                                        .padding(.horizontal, 6)
-                                        .padding(.vertical, 2)
-                                        .background(FTColor.accent.opacity(0.2), in: Capsule())
+            Group {
+                if store.zones.isEmpty {
+                    ContentUnavailableView {
+                        Label("No places yet", systemImage: "mappin.and.ellipse")
+                    } description: {
+                        Text("Add a place to set your watch radius for nearby USGS earthquakes.")
+                    } actions: {
+                        Button("Add place") { addPlace() }
+                            .buttonStyle(.borderedProminent)
+                            .tint(FTColor.accent)
+                    }
+                } else {
+                    List {
+                        ForEach(store.zones) { zone in
+                            Button {
+                                editing = zone
+                            } label: {
+                                VStack(alignment: .leading, spacing: 4) {
+                                    HStack {
+                                        Text(zone.name).font(.headline)
+                                        if zone.isPrimary {
+                                            Text("Primary")
+                                                .font(.caption2.weight(.semibold))
+                                                .padding(.horizontal, 6)
+                                                .padding(.vertical, 2)
+                                                .background(FTColor.accent.opacity(0.2), in: Capsule())
+                                        }
+                                    }
+                                    Text(zoneSubtitle(zone))
+                                        .font(.subheadline)
+                                        .foregroundStyle(.secondary)
                                 }
                             }
-                            Text(zoneSubtitle(zone))
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
+                            .accessibilityElement(children: .combine)
+                            .accessibilityLabel(zoneRowLabel(zone))
+                            .accessibilityHint("Opens place editor")
+                        }
+                        .onDelete { indexSet in
+                            indexSet.forEach { store.removeZone(id: store.zones[$0].id) }
                         }
                     }
-                    .accessibilityElement(children: .combine)
-                    .accessibilityLabel(zoneRowLabel(zone))
-                    .accessibilityHint("Opens place editor")
-                }
-                .onDelete { indexSet in
-                    indexSet.forEach { store.removeZone(id: store.zones[$0].id) }
                 }
             }
             .navigationTitle("Places")
