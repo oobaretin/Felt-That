@@ -23,6 +23,7 @@ Package.resolved
 # Secrets
 .env
 .env.*
+!.env.example
 *.p12
 *.mobileprovision
 
