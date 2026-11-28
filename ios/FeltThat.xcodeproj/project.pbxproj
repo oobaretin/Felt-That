@@ -1,0 +1,306 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+		7B0D136EA7DA4A3EA4BE2F1F /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741212FD90C54E95A69E944A /* DesignTokens.swift */; };
+		ED2B634D50F0402EB43C252E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F6FD6D226E43AAABB3180C /* Theme.swift */; };
+		73A40818E8F441F399843F4D /* FeltThatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD7CFC9F91424FA18FBC5CDC /* FeltThatApp.swift */; };
+		E1B848E4373D45DAB6B3A1B9 /* FeltEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439C3089C6FF403ABF42C5B0 /* FeltEntry.swift */; };
+		F789B3C882DC409F90E4F47B /* FeltJournalEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C0A06241F14537A9A8653C /* FeltJournalEntry.swift */; };
+		CFFB26A589B74ADE837EE7A8 /* Place.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69FA92555FF4A1C99B79A35 /* Place.swift */; };
+		4B27817D8D444EF68E22B2AA /* StoredPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40027A0466584B839D4A1760 /* StoredPreferences.swift */; };
+		78DEB26CB6D5469187EB7EFA /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D6E2A226CD84151814B1942 /* AppStore.swift */; };
+		73A5ED876ACC4834802B3DD5 /* BackgroundRefresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85FE42009FE9428EB4983840 /* BackgroundRefresh.swift */; };
+		BB7F5026CD944675819EB917 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A20E0DF52614B9F99BC4921 /* LocationService.swift */; };
+		E42F67EC21514EB49CEC5EA0 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6ADAB79DE0049D3A38244BE /* NotificationService.swift */; };
+		52876E4BC0E54328ADD2AD02 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = D44BECCA6E6C4087AC55B3EA /* Persistence.swift */; };
+		1DA25EEFE74B4204814CC037 /* PlacesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 375C9B433AD045539E54B0E9 /* PlacesRepository.swift */; };
+		8D369B2FE9654CC58DBCE365 /* SettingsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01C39DB1911547D39F6B0352 /* SettingsRepository.swift */; };
+		0FC0D194B2E24FA9ABC63796 /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F6545873B34F6298531584 /* SubscriptionService.swift */; };
+		05778D45FB604B75A6153A86 /* ZipCodeGeocoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA7CF5F283F468CA2E6D11D /* ZipCodeGeocoder.swift */; };
+		574F5AB2450D4640A37E76B5 /* EventDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A16E5FC16E45138AC6AB95 /* EventDetailView.swift */; };
+		6EC09EA72294406DB9E75E50 /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8447D9A6F4E4AEA86212C7C /* FeedView.swift */; };
+		6A01B32E3F324B47A98D1332 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BD08BE23F042A29EDF2C49 /* MainTabView.swift */; };
+		9BCD0C0AF3F246A48545EC6A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40F7B2910B8D4FEAAEABEEBB /* OnboardingView.swift */; };
+		833FFA32CFEA450B91A1B23F /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C413422E49324C39AF1F38CD /* PaywallView.swift */; };
+		8A39A647B9B24617BC771EF2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4808878BAAFF4F3481EBD4DB /* RootView.swift */; };
+		5C04D9235436439B8C0AE01D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69A2D7F1898B41ECA2D778B0 /* SettingsView.swift */; };
+		59F67986A9F24E3CB60F686A /* ZipCodeLookupSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = E49F10B1281447048E3BCCB8 /* ZipCodeLookupSection.swift */; };
+		CCFAD6938285498A91ECFA66 /* ZonesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F61D9CFC6234FA58502A016 /* ZonesView.swift */; };
+		EA5539E471754F848770EE5E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DD47E12579D14436B0BCFC17 /* Assets.xcassets */; };
+		8533E20374074B55A5F12070 /* FeltThat.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 4FBC5CFFC5B34566B9CD6029 /* FeltThat.storekit */; };
+		22ADF7EC2D7E46EC8FE023E2 /* FeltThatCore in Frameworks */ = {isa = PBXBuildFile; productRef = E4962CBB01D34C39BC6BE7FC /* FeltThatCore */; };
+		741212FD90C54E95A69E944A /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DesignTokens.swift; path = FeltThat/Design/DesignTokens.swift; sourceTree = SOURCE_ROOT; };
+		B0F6FD6D226E43AAABB3180C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = FeltThat/Design/Theme.swift; sourceTree = SOURCE_ROOT; };
+		BD7CFC9F91424FA18FBC5CDC /* FeltThatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FeltThatApp.swift; path = FeltThat/FeltThatApp.swift; sourceTree = SOURCE_ROOT; };
+		439C3089C6FF403ABF42C5B0 /* FeltEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FeltEntry.swift; path = FeltThat/Models/FeltEntry.swift; sourceTree = SOURCE_ROOT; };
+		77C0A06241F14537A9A8653C /* FeltJournalEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FeltJournalEntry.swift; path = FeltThat/Models/FeltJournalEntry.swift; sourceTree = SOURCE_ROOT; };
+		F69FA92555FF4A1C99B79A35 /* Place.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Place.swift; path = FeltThat/Models/Place.swift; sourceTree = SOURCE_ROOT; };
+		40027A0466584B839D4A1760 /* StoredPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StoredPreferences.swift; path = FeltThat/Models/StoredPreferences.swift; sourceTree = SOURCE_ROOT; };
+		3D6E2A226CD84151814B1942 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppStore.swift; path = FeltThat/Services/AppStore.swift; sourceTree = SOURCE_ROOT; };
+		85FE42009FE9428EB4983840 /* BackgroundRefresh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BackgroundRefresh.swift; path = FeltThat/Services/BackgroundRefresh.swift; sourceTree = SOURCE_ROOT; };
+		8A20E0DF52614B9F99BC4921 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LocationService.swift; path = FeltThat/Services/LocationService.swift; sourceTree = SOURCE_ROOT; };
+		A6ADAB79DE0049D3A38244BE /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotificationService.swift; path = FeltThat/Services/NotificationService.swift; sourceTree = SOURCE_ROOT; };
+		D44BECCA6E6C4087AC55B3EA /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Persistence.swift; path = FeltThat/Services/Persistence.swift; sourceTree = SOURCE_ROOT; };
+		375C9B433AD045539E54B0E9 /* PlacesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlacesRepository.swift; path = FeltThat/Services/PlacesRepository.swift; sourceTree = SOURCE_ROOT; };
+		01C39DB1911547D39F6B0352 /* SettingsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsRepository.swift; path = FeltThat/Services/SettingsRepository.swift; sourceTree = SOURCE_ROOT; };
+		29F6545873B34F6298531584 /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubscriptionService.swift; path = FeltThat/Services/SubscriptionService.swift; sourceTree = SOURCE_ROOT; };
+		1FA7CF5F283F468CA2E6D11D /* ZipCodeGeocoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ZipCodeGeocoder.swift; path = FeltThat/Services/ZipCodeGeocoder.swift; sourceTree = SOURCE_ROOT; };
+		A8A16E5FC16E45138AC6AB95 /* EventDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = EventDetailView.swift; path = FeltThat/Views/EventDetailView.swift; sourceTree = SOURCE_ROOT; };
+		E8447D9A6F4E4AEA86212C7C /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FeedView.swift; path = FeltThat/Views/FeedView.swift; sourceTree = SOURCE_ROOT; };
+		E5BD08BE23F042A29EDF2C49 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = FeltThat/Views/MainTabView.swift; sourceTree = SOURCE_ROOT; };
+		40F7B2910B8D4FEAAEABEEBB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OnboardingView.swift; path = FeltThat/Views/OnboardingView.swift; sourceTree = SOURCE_ROOT; };
+		C413422E49324C39AF1F38CD /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PaywallView.swift; path = FeltThat/Views/PaywallView.swift; sourceTree = SOURCE_ROOT; };
+		4808878BAAFF4F3481EBD4DB /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = FeltThat/Views/RootView.swift; sourceTree = SOURCE_ROOT; };
+		69A2D7F1898B41ECA2D778B0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = FeltThat/Views/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		E49F10B1281447048E3BCCB8 /* ZipCodeLookupSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ZipCodeLookupSection.swift; path = FeltThat/Views/ZipCodeLookupSection.swift; sourceTree = SOURCE_ROOT; };
+		0F61D9CFC6234FA58502A016 /* ZonesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ZonesView.swift; path = FeltThat/Views/ZonesView.swift; sourceTree = SOURCE_ROOT; };
+		81220F2BCFCA4E0B8E8DDD60 /* FeltThat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FeltThat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C88B2DA8DD604BACBC7D6B4C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = FeltThat/Info.plist; sourceTree = SOURCE_ROOT; };
+		52AD7B58949B4C50BD07602E /* FeltThat.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = FeltThat.entitlements; path = FeltThat/FeltThat.entitlements; sourceTree = SOURCE_ROOT; };
+		DD47E12579D14436B0BCFC17 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = FeltThat/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		4FBC5CFFC5B34566B9CD6029 /* FeltThat.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; name = FeltThat.storekit; path = FeltThat/FeltThat.storekit; sourceTree = SOURCE_ROOT; };
+		3C3AAC1940AB4442B57EC98E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				81220F2BCFCA4E0B8E8DDD60 /* FeltThat.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F6D8153136ED464BA9ED7662 /* FeltThat */ = {
+			isa = PBXGroup;
+			children = (
+				741212FD90C54E95A69E944A /* DesignTokens.swift */,
+				B0F6FD6D226E43AAABB3180C /* Theme.swift */,
+				BD7CFC9F91424FA18FBC5CDC /* FeltThatApp.swift */,
+				439C3089C6FF403ABF42C5B0 /* FeltEntry.swift */,
+				77C0A06241F14537A9A8653C /* FeltJournalEntry.swift */,
+				F69FA92555FF4A1C99B79A35 /* Place.swift */,
+				40027A0466584B839D4A1760 /* StoredPreferences.swift */,
+				3D6E2A226CD84151814B1942 /* AppStore.swift */,
+				85FE42009FE9428EB4983840 /* BackgroundRefresh.swift */,
+				8A20E0DF52614B9F99BC4921 /* LocationService.swift */,
+				A6ADAB79DE0049D3A38244BE /* NotificationService.swift */,
+				D44BECCA6E6C4087AC55B3EA /* Persistence.swift */,
+				375C9B433AD045539E54B0E9 /* PlacesRepository.swift */,
+				01C39DB1911547D39F6B0352 /* SettingsRepository.swift */,
+				29F6545873B34F6298531584 /* SubscriptionService.swift */,
+				1FA7CF5F283F468CA2E6D11D /* ZipCodeGeocoder.swift */,
+				A8A16E5FC16E45138AC6AB95 /* EventDetailView.swift */,
+				E8447D9A6F4E4AEA86212C7C /* FeedView.swift */,
+				E5BD08BE23F042A29EDF2C49 /* MainTabView.swift */,
+				40F7B2910B8D4FEAAEABEEBB /* OnboardingView.swift */,
+				C413422E49324C39AF1F38CD /* PaywallView.swift */,
+				4808878BAAFF4F3481EBD4DB /* RootView.swift */,
+				69A2D7F1898B41ECA2D778B0 /* SettingsView.swift */,
+				E49F10B1281447048E3BCCB8 /* ZipCodeLookupSection.swift */,
+				0F61D9CFC6234FA58502A016 /* ZonesView.swift */,
+				DD47E12579D14436B0BCFC17 /* file */,
+				4FBC5CFFC5B34566B9CD6029 /* file */,
+				C88B2DA8DD604BACBC7D6B4C /* file */,
+				52AD7B58949B4C50BD07602E /* file */,
+			);
+			name = FeltThat;
+			sourceTree = "<group>";
+		};
+		37F7A233E6B545A087DF9686 = {
+			isa = PBXGroup;
+			children = (
+				F6D8153136ED464BA9ED7662 /* FeltThat */,
+				3C3AAC1940AB4442B57EC98E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4C55BD8579C84A94943699D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22ADF7EC2D7E46EC8FE023E2 /* FeltThatCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		770B1948B8C94AACA15A714A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B0D136EA7DA4A3EA4BE2F1F /* DesignTokens.swift in Sources */,
+				ED2B634D50F0402EB43C252E /* Theme.swift in Sources */,
+				73A40818E8F441F399843F4D /* FeltThatApp.swift in Sources */,
+				E1B848E4373D45DAB6B3A1B9 /* FeltEntry.swift in Sources */,
+				F789B3C882DC409F90E4F47B /* FeltJournalEntry.swift in Sources */,
+				CFFB26A589B74ADE837EE7A8 /* Place.swift in Sources */,
+				4B27817D8D444EF68E22B2AA /* StoredPreferences.swift in Sources */,
+				78DEB26CB6D5469187EB7EFA /* AppStore.swift in Sources */,
+				73A5ED876ACC4834802B3DD5 /* BackgroundRefresh.swift in Sources */,
+				BB7F5026CD944675819EB917 /* LocationService.swift in Sources */,
+				E42F67EC21514EB49CEC5EA0 /* NotificationService.swift in Sources */,
+				52876E4BC0E54328ADD2AD02 /* Persistence.swift in Sources */,
+				1DA25EEFE74B4204814CC037 /* PlacesRepository.swift in Sources */,
+				8D369B2FE9654CC58DBCE365 /* SettingsRepository.swift in Sources */,
+				0FC0D194B2E24FA9ABC63796 /* SubscriptionService.swift in Sources */,
+				05778D45FB604B75A6153A86 /* ZipCodeGeocoder.swift in Sources */,
+				574F5AB2450D4640A37E76B5 /* EventDetailView.swift in Sources */,
+				6EC09EA72294406DB9E75E50 /* FeedView.swift in Sources */,
+				6A01B32E3F324B47A98D1332 /* MainTabView.swift in Sources */,
+				9BCD0C0AF3F246A48545EC6A /* OnboardingView.swift in Sources */,
+				833FFA32CFEA450B91A1B23F /* PaywallView.swift in Sources */,
+				8A39A647B9B24617BC771EF2 /* RootView.swift in Sources */,
+				5C04D9235436439B8C0AE01D /* SettingsView.swift in Sources */,
+				59F67986A9F24E3CB60F686A /* ZipCodeLookupSection.swift in Sources */,
+				CCFAD6938285498A91ECFA66 /* ZonesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D18CBAFDED6F496691510570 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA5539E471754F848770EE5E /* Assets.xcassets in Resources */,
+				8533E20374074B55A5F12070 /* FeltThat.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A66723EA2E924486B97D16BF /* FeltThat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1F568EBF3944B5FAFBF3467 /* Build configuration list for PBXNativeTarget "FeltThat" */;
+			buildPhases = (
+				770B1948B8C94AACA15A714A /* Sources */,
+				4C55BD8579C84A94943699D7 /* Frameworks */,
+				D18CBAFDED6F496691510570 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = FeltThat;
+			packageProductDependencies = (
+				E4962CBB01D34C39BC6BE7FC /* FeltThatCore */,
+			);
+			productName = FeltThat;
+			productReference = 81220F2BCFCA4E0B8E8DDD60 /* FeltThat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		483F1D08642042C2992FB84C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 0;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = D1D09B3518D741349E8CE32F /* Build configuration list for PBXProject "FeltThat" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 37F7A233E6B545A087DF9686;
+			packageReferences = (
+				16AD2E63A88242DAB548DE51 /* XCLocalSwiftPackageReference "../FeltThatCore" */,
+			);
+			productRefGroup = 3C3AAC1940AB4442B57EC98E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A66723EA2E924486B97D16BF /* FeltThat */,
+			);
+		};
+		16AD2E63A88242DAB548DE51 /* XCLocalSwiftPackageReference "../FeltThatCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../FeltThatCore;
+		};
+		E4962CBB01D34C39BC6BE7FC /* FeltThatCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16AD2E63A88242DAB548DE51 /* XCLocalSwiftPackageReference "../FeltThatCore" */;
+			productName = FeltThatCore;
+		};
+		1DC9A07C40CE4D0593F83FBD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		004EFD26E91F4A9C9A91A02A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5CFBB0039F554AF3862AB634 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FeltThat/FeltThat.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FeltThat/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.feltthat.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+			name = Debug;
+		};
+		A1C0B90B844244A184334A4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FeltThat/FeltThat.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FeltThat/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.feltthat.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D1D09B3518D741349E8CE32F /* Build configuration list for PBXProject "FeltThat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DC9A07C40CE4D0593F83FBD /* Debug */,
+				004EFD26E91F4A9C9A91A02A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1F568EBF3944B5FAFBF3467 /* Build configuration list for PBXNativeTarget "FeltThat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5CFBB0039F554AF3862AB634 /* Debug */,
+				A1C0B90B844244A184334A4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 483F1D08642042C2992FB84C /* Project object */;
+}

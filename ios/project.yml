@@ -1,0 +1,47 @@
+name: FeltThat
+options:
+  bundleIdPrefix: com.feltthat
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+packages:
+  FeltThatCore:
+    path: ../FeltThatCore
+targets:
+  FeltThat:
+    type: application
+    platform: iOS
+    sources:
+      - path: FeltThat
+        excludes:
+          - "**/*.storekit"
+    info:
+      path: FeltThat/Info.plist
+      properties:
+        CFBundleDisplayName: Felt That
+    entitlements:
+      path: FeltThat/FeltThat.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.feltthat.app
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES
+    dependencies:
+      - package: FeltThatCore
+    scheme:
+      testTargets: []
+      storeKitConfiguration: FeltThat/FeltThat.storekit
+schemes:
+  FeltThat:
+    build:
+      targets:
+        FeltThat: all
+    run:
+      config: Debug
+      storeKitConfiguration: FeltThat/FeltThat.storekit
